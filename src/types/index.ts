@@ -1,0 +1,1 @@
+export type {ISendOtp, ISendOtpResponse} from "@/types/auth.type"
